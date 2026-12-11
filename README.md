@@ -49,17 +49,23 @@ src/
 `vercel.json` and `public/_redirects` are included so that refreshing on `/product/:id` works on Vercel and Netlify. Import the GitHub repo into either service; build command `npm run build`, output directory `dist`.
 
 ## Screenshots
+**Product List:**
 
-Add your own screenshots to a `screenshots/` folder and link them here:
+<img width="651" height="600" alt="list" src="https://github.com/user-attachments/assets/29850fab-216e-43ee-9d3b-4d4fa835b19a" />
 
-| Page | Screenshot |
-| --- | --- |
-| Product list | `![Product list](screenshots/list.png)` |
-| Search + filter | `![Search](screenshots/search.png)` |
-| Product detail | `![Detail](screenshots/detail.png)` |
-| Cart | `![Cart](screenshots/cart.png)` |
+ 
+**Search and Filter:**
 
+ <img width="642" height="570" alt="search" src="https://github.com/user-attachments/assets/d5c669a4-449e-4c0b-a593-c0628496e259" />
+ 
+**Product Detail:**
+
+ <img width="639" height="571" alt="detail" src="https://github.com/user-attachments/assets/097529a9-dac1-4a1f-9909-015c70d8f4d9" />
+ 
+ **Cart:**
+ 
+ <img width="641" height="568" alt="cart" src="https://github.com/user-attachments/assets/84cad22d-32b4-486e-9ad4-2acbac47a4ee" />
 ## Links
 
-- GitHub repo: _add link_
+- GitHub repo:[https://github.com/areej12371/product-explorer](https://github.com/areej12371/product-explorer)).
 - Live demo: _add link (optional)_
